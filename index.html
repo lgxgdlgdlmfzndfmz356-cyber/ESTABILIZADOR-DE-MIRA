@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FF Optimizer Pro - Red Life</title>
+    <style>
+        :root {
+            --primary-red: #ff0000;
+            --dark-red: #8b0000;
+            --bg-black: #0a0a0a;
+            --card-bg: #141414;
+            --text-white: #e0e0e0;
+        }
+
+        body {
+            background-color: var(--bg-black);
+            color: var(--text-white);
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .panel {
+            width: 400px;
+            background: var(--card-bg);
+            border: 1px solid var(--dark-red);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.15);
+            text-align: center;
+        }
+
+        h1 {
+            color: var(--primary-red);
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+        }
+
+        .status-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .status-box {
+            background: #1a1a1a;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 3px solid var(--primary-red);
+        }
+
+        .status-box span {
+            display: block;
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        .status-box strong {
+            font-size: 1.2rem;
+            color: var(--primary-red);
+        }
+
+        .toggle-section {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        .switch-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #222;
+        }
+
+        .btn-launch {
+            width: 100%;
+            background: linear-gradient(45deg, var(--dark-red), var(--primary-red));
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 10px;
+        }
+
+        .btn-launch:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+        }
+
+        .footer-tag {
+            font-size: 0.7rem;
+            color: #444;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="panel">
+    <h1>System Optimized</h1>
+
+    <div class="status-container">
+        <div class="status-box">
+            <span>TAXA DE QUADROS</span>
+            <strong>120 Hz</strong>
+        </div>
+        <div class="status-box">
+            <span>ESTABILIDADE</span>
+            <strong>99.8%</strong>
+        </div>
+    </div>
+
+    <div class="toggle-section">
+        <div class="switch-item">
+            <span>Otimização de Mira</span>
+            <span style="color: var(--primary-red);">ATIVO</span>
+        </div>
+        <div class="switch-item">
+            <span>Modo Anti-Distração</span>
+            <span style="color: var(--primary-red);">ON</span>
+        </div>
+        <div class="switch-item">
+            <span>Bloqueio de Anúncios</span>
+            <span style="color: var(--primary-red);">FULL</span>
+        </div>
+    </div>
+
+    <button class="btn-launch">Entrar no Free Fire</button>
+
+    <div class="footer-tag">LIFE & PERFORMANCE ENGINE v1.0</div>
+</div>
+
+</body>
+</html>
